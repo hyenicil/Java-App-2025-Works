@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/InClassAssignment/InClassAssignment.iml" filepath="$PROJECT_DIR$/InClassAssignment/InClassAssignment.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Java-App-2025-Works.iml" filepath="$PROJECT_DIR$/.idea/Java-App-2025-Works.iml" />
+    </modules>
+  </component>
+</project>
