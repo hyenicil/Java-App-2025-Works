@@ -4,6 +4,7 @@
     <modules>
       <module fileurl="file://$PROJECT_DIR$/InClassAssignment/InClassAssignment.iml" filepath="$PROJECT_DIR$/InClassAssignment/InClassAssignment.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/Java-App-2025-Works.iml" filepath="$PROJECT_DIR$/.idea/Java-App-2025-Works.iml" />
+      <module fileurl="file://$PROJECT_DIR$/InClassAssignment/ScheduleLib - 1/ScheduleLib - 1.iml" filepath="$PROJECT_DIR$/InClassAssignment/ScheduleLib - 1/ScheduleLib - 1.iml" />
     </modules>
   </component>
 </project>
