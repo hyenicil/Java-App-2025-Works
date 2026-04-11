@@ -1,10 +1,10 @@
-/*
+package alarm;/*
 * Sınıfın LocalTime parametreli ctor'u ile yaratılan nesne için, aldığı zaman geldiğinde start metodu ile verilen
 * callback'e ilişkin metot çağrılacaktır.Sınıfın LocalDateTime parametreli ctor'u ile yaratılan nesne için, aldığı
 * tarih-zaman geldiğinde start metodu ile verilen callback'e ilişkin metot çağrılacaktır. Sınıfın LocalDate parametreli
 * ctor'u ile yaratılan nesne için, aldığı tarih geldiğinde (geceyarısı) geldiğinde start metodu ile verilen callback'e
 * ilişkin metot çağrılacaktır. Sınıf tarihin, zamanın ya da tarih zamanın geçmiş olup olmadığını kontrol etmeyecektir.
- * cancel metodu Alarm'ı iptal eder.
+ * cancel metodu alarm.Alarm'ı iptal eder.
 * */
 
 import java.time.LocalDate;
